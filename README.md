@@ -5,9 +5,9 @@ A CNN-based image classifier that identifies 7 types of clouds from photos using
 ## Features
 
 - Classifies images into 7 cloud categories: cirriform, clear sky, cumulonimbus, cumulus, high cumuliform, stratiform, and stratocumulus
-- Custom CNN with a two-stage architecture: convolutional feature extractor + linear classifier
+- Custom CNN with a two-stage architecture: convolutional feature extractor (Conv2d + ELU + MaxPool) + linear classifier
 - Data augmentation during training (random flips, rotations, auto-contrast)
-- Evaluation with per-class precision and macro/micro recall metrics
+- Evaluation with per-class precision and macro/micro recall metrics (53.9% micro precision on test set)
 
 ## Tech Stack
 
